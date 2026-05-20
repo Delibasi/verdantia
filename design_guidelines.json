@@ -1,0 +1,145 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy)",
+  "vibe": "Editorial magazine quality, grounded, natural, calm, premium sustainability.",
+  "colors": {
+    "primary": "#2C4C3B",
+    "primary_foreground": "#F4F1ED",
+    "background": "#F4F1ED",
+    "foreground": "#1A1A1A",
+    "card": "#FFFFFF",
+    "card_foreground": "#1A1A1A",
+    "muted": "#E5E0D8",
+    "muted_foreground": "#666666",
+    "accent": "#C49A76",
+    "accent_foreground": "#1A1A1A",
+    "border": "#D1CCC3"
+  },
+  "typography": {
+    "headings": "Cormorant Garamond, serif (elegant, editorial)",
+    "body": "Outfit, sans-serif (clean, modern, legible)",
+    "rules": [
+      "No Inter or generic defaults.",
+      "Headings strictly use tracking-tight or tracking-tighter.",
+      "Overlines/labels must be Uppercase + Wide Spacing (tracking-[0.2em])."
+    ]
+  },
+  "layout_spacing": {
+    "generous_spacing": "Use p-12, p-16, py-24, py-32 for section breathing room.",
+    "bento_grid": "Use Mode A 'Tetris' Grid for category and featured product displays. grid-cols-1 md:grid-cols-12 with wide gaps (gap-8)."
+  },
+  "surfaces": {
+    "header": "Glassmorphism: backdrop-blur-xl bg-white/70, border-b border-white/20, shadow-sm.",
+    "cards": "Subtle rounded corners (rounded-2xl), flat background (bg-white), 1px border-border, gentle shadow-sm on hover.",
+    "footer": "Solid Deep Forest Green background (bg-[#2C4C3B]), light text (text-[#F4F1ED]), py-24 padding."
+  },
+  "animations": {
+    "hero": "Fade up text with framer-motion, staggered entrance.",
+    "hover": "Cards slightly lift (-translate-y-1) and gain shadow. Buttons smoothly transition colors."
+  },
+  "components_needed": [
+    "lucide-react (icons)",
+    "framer-motion (animations)",
+    "Shadcn Input, Textarea, Button, Form (for Contact API)",
+    "react-hook-form",
+    "zod"
+  ],
+  "content_dutch": {
+    "hero": {
+      "title": "Natuurlijk Leven, Bewust Kiezen.",
+      "subtitle": "Verdantia / EchoHabitat biedt duurzame huishoudelijke en persoonlijke verzorgingsproducten voor een wereld in balans.",
+      "cta": "Ontdek Collectie"
+    },
+    "about": {
+      "title": "Ons Verhaal",
+      "text": "Wij geloven dat echte luxe in harmonie met de natuur bestaat. Onze collectie is zorgvuldig samengesteld uit hernieuwbare bronnen, met respect voor vakmanschap en de aarde."
+    },
+    "categories": [
+      {
+        "title": "Huishoudelijk",
+        "image": "category_household"
+      },
+      {
+        "title": "Keuken",
+        "image": "category_kitchen"
+      },
+      {
+        "title": "Persoonlijke Verzorging",
+        "image": "category_personal_care"
+      }
+    ],
+    "featured_products": [
+      {
+        "name": "Bamboe Luchtreiniger",
+        "price": "€ 45,00",
+        "tags": ["CO₂-Neutraal"],
+        "image": "bamboo_purifier"
+      },
+      {
+        "name": "Olijfhouten Snijplank",
+        "price": "€ 38,50",
+        "tags": ["Biologisch Afbreekbaar"],
+        "image": "olive_board"
+      },
+      {
+        "name": "Glazen Waterfles",
+        "price": "€ 24,00",
+        "tags": ["Recyclebaar"],
+        "image": "glass_bottle"
+      },
+      {
+        "name": "Verzorgingsset",
+        "price": "€ 32,00",
+        "tags": ["Plasticvrij"],
+        "image": "personal_care"
+      }
+    ],
+    "stats": [
+      "100% Duurzame Verpakking",
+      "0 Plastic in Onze Keten",
+      "50+ Gecontroleerde Leveranciers"
+    ],
+    "contact": {
+      "title": "Neem Contact Op",
+      "subtitle": "Heb je een vraag over onze producten of duurzaamheidsmissie? We horen graag van je.",
+      "fields": {
+        "name": "Naam",
+        "email": "E-mailadres",
+        "subject": "Onderwerp",
+        "message": "Bericht"
+      },
+      "submit": "Versturen",
+      "api_endpoint": "POST /api/contact"
+    },
+    "footer": {
+      "kvk": "KVK-nummer: 73005851",
+      "btw": "BTW-nummer: NL004567890B01",
+      "email": "info@verdantia.nl",
+      "hours": "Ma–Vr: 09:00–17:00"
+    }
+  },
+  "media_urls": {
+    "hero_image": "https://static.prod-images.emergentagent.com/jobs/15312910-7290-460f-93a6-e7e5e604ff99/images/7a2d1f3ac39fba98462c1499446c3ec914046cb76e77a4715c68d76e83db8839.png",
+    "bamboo_purifier": "https://static.prod-images.emergentagent.com/jobs/15312910-7290-460f-93a6-e7e5e604ff99/images/f2ec828eb568113f19916b845ba52842afa6ad685f82392eea1ec65befe1f456.png",
+    "olive_board": "https://static.prod-images.emergentagent.com/jobs/15312910-7290-460f-93a6-e7e5e604ff99/images/861942dbe461c0b52bc348e67db961d0f94244170d0ca941bdf1adecfdb3d122.png",
+    "glass_bottle": "https://static.prod-images.emergentagent.com/jobs/15312910-7290-460f-93a6-e7e5e604ff99/images/9c1c469f8064c5d207034818fd758121adb6525d923c05a618ffd5b02b235871.png",
+    "personal_care": "https://static.prod-images.emergentagent.com/jobs/15312910-7290-460f-93a6-e7e5e604ff99/images/169a399655e7f00b875acd51a8828c697f85b1b5dd4c2207fefe44a906a17394.png",
+    "category_household": "https://images.unsplash.com/photo-1690310588500-fc19cb92b26d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwc3VzdGFpbmFibGUlMjBob21lJTIwZGVjb3IlMjBuYXR1cmUlMjBuZXV0cmFsJTIwdG9uZXN8ZW58MHx8fHwxNzc5MzEyOTY1fDA&ixlib=rb-4.1.0&q=85",
+    "category_kitchen": "https://static.prod-images.emergentagent.com/jobs/15312910-7290-460f-93a6-e7e5e604ff99/images/861942dbe461c0b52bc348e67db961d0f94244170d0ca941bdf1adecfdb3d122.png",
+    "category_personal_care": "https://static.prod-images.emergentagent.com/jobs/15312910-7290-460f-93a6-e7e5e604ff99/images/169a399655e7f00b875acd51a8828c697f85b1b5dd4c2207fefe44a906a17394.png"
+  },
+  "instructions_to_main_agent": [
+    "Build out the frontend for Verdantia using React, Tailwind CSS, and Shadcn UI.",
+    "Implement a working POST endpoint at /api/contact in the backend (FastAPI). Ensure the frontend form connects to it.",
+    "Use 'Cormorant Garamond' for headings and 'Outfit' for body text. Do not use Inter.",
+    "Do NOT use generic card components everywhere. Use pure HTML/Tailwind for the Bento Grid and editorial layouts.",
+    "The Hero overlay should be bg-black/30 or bg-white/20, ensuring the generated hero image is clearly visible.",
+    "Include data-testid attributes on all interactive elements.",
+    "All Dutch text provided in content_dutch must be used verbatim.",
+    "Create an 'Ons Verhaal' (About) section with the sustainability statistics and story.",
+    "Create a Bento Grid for the 3 categories.",
+    "Create a section for the 4 featured products showcasing prices and sustainability tags.",
+    "The Contact form must include Naam, E-mailadres, Onderwerp, and Bericht fields. Connect this form to the /api/contact endpoint.",
+    "Add a robust, solid background footer with the KVK, BTW, E-mail, en Openingstijden as requested."
+  ]
+}
