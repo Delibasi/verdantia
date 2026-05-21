@@ -42,7 +42,7 @@ function Nav() {
   return (
     <header
       data-testid="site-header"
-      className="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-[#F4F1ED]/70 border-b border-[#D1CCC3]/70"
+      className="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-[#F4F1ED]/70"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">
         <a
@@ -52,10 +52,10 @@ function Nav() {
           data-testid="brand-logo"
         >
           <Leaf className="w-5 h-5 text-[#2C4C3B]" strokeWidth={1.5} />
-          <span className="font-serif-display text-2xl md:text-[26px] tracking-tight text-[#1A1A1A]">
+          <span className="font-serif-display text-2xl md:text-[26px] tracking-tight text-[#2C4C3B]">
             Verdantia
           </span>
-          <span className="hidden md:inline overline ml-2 mt-1">EchoHabitat</span>
+          <span className="hidden md:inline eyebrow ml-2 mt-1 text-[#2C4C3B]/70">EchoHabitat</span>
         </a>
         <nav className="hidden md:flex items-center gap-8">
           {items.map((it) => (
@@ -63,7 +63,7 @@ function Nav() {
               key={it.id}
               onClick={() => goTo(it.id)}
               data-testid={`nav-${it.id}`}
-              className="text-sm text-[#1A1A1A]/80 hover:text-[#2C4C3B] transition-colors link-underline"
+              className="text-sm text-[#1A1A1A]/80 hover:text-[#8B6F47] transition-colors"
             >
               {it.label}
             </button>
@@ -92,8 +92,7 @@ function Hero() {
           animate="show"
           className="lg:col-span-7"
         >
-          <motion.div variants={fadeUp} className="overline mb-6 flex items-center gap-3">
-            <span className="inline-block h-px w-10 bg-[#2C4C3B]" />
+          <motion.div variants={fadeUp} className="eyebrow mb-6">
             Duurzaam leven · sinds 2018
           </motion.div>
           <motion.h1
@@ -101,7 +100,7 @@ function Hero() {
             className="font-serif-display text-[44px] sm:text-[64px] md:text-[84px] leading-[0.95] tracking-tight text-[#1A1A1A]"
           >
             Natuurlijk Leven,
-            <span className="block italic text-[#2C4C3B]">Bewust Kiezen.</span>
+            <span className="block italic text-[#8B6F47]">Bewust Kiezen.</span>
           </motion.h1>
           <motion.p
             variants={fadeUp}
@@ -136,7 +135,7 @@ function Hero() {
               ["50+", "Leveranciers"],
             ].map(([num, label]) => (
               <div key={label}>
-                <div className="font-serif-display text-3xl md:text-4xl text-[#2C4C3B]">{num}</div>
+                <div className="font-serif-display text-3xl md:text-4xl text-[#8B6F47]">{num}</div>
                 <div className="mt-1 text-[12px] uppercase tracking-[0.18em] text-[#1A1A1A]/60">{label}</div>
               </div>
             ))}
@@ -155,8 +154,8 @@ function Hero() {
               alt="Sustainable living"
               className="w-full h-full object-cover"
             />
-            <div className="absolute bottom-5 left-5 right-5 bg-[#F4F1ED]/90 backdrop-blur-md px-5 py-4 border border-[#D1CCC3]">
-              <div className="overline text-[10px]">Editie 01 · 2026</div>
+            <div className="absolute bottom-5 left-5 right-5 bg-[#F4F1ED]/90 backdrop-blur-md px-5 py-4">
+              <div className="eyebrow text-[10px]">Editie 01 · 2026</div>
               <div className="font-serif-display text-xl mt-1">"Echte luxe is in harmonie met de aarde."</div>
             </div>
           </div>
@@ -168,12 +167,12 @@ function Hero() {
 
 function About() {
   return (
-    <section id="verhaal" className="py-24 md:py-32 border-t border-[#D1CCC3]">
+    <section id="verhaal" className="py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-1 md:grid-cols-12 gap-10">
         <div className="md:col-span-4">
-          <div className="overline mb-4">— 01 / Ons Verhaal</div>
+          <div className="eyebrow mb-4">01 / Ons Verhaal</div>
           <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] text-[#1A1A1A]">
-            Een leven in <span className="italic text-[#2C4C3B]">balans</span> met de natuur.
+            Een leven in <span className="italic text-[#8B6F47]">balans</span> met de natuur.
           </h2>
         </div>
         <div className="md:col-span-7 md:col-start-6">
@@ -193,8 +192,8 @@ function About() {
               { icon: Sparkles, t: "Vakmanschap", d: "Handgemaakt door geselecteerde ateliers." },
               { icon: Check, t: "Transparant", d: "Volledige inzicht in onze keten." },
             ].map(({ icon: Icon, t, d }) => (
-              <div key={t} className="border-l border-[#2C4C3B]/40 pl-4">
-                <Icon className="w-4 h-4 text-[#2C4C3B] mb-3" strokeWidth={1.5} />
+              <div key={t}>
+                <Icon className="w-4 h-4 text-[#8B6F47] mb-3" strokeWidth={1.5} />
                 <div className="font-serif-display text-xl text-[#1A1A1A]">{t}</div>
                 <div className="text-sm text-[#1A1A1A]/60 mt-1">{d}</div>
               </div>
@@ -213,11 +212,11 @@ function Categories() {
     { id: "verzorging", title: "Persoonlijke Verzorging", sub: "Lichaam in balans", img: IMG.personal, span: "md:col-span-5" },
   ];
   return (
-    <section id="collectie" className="py-24 md:py-32 border-t border-[#D1CCC3]">
+    <section id="collectie" className="py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
           <div>
-            <div className="overline mb-3">— 02 / Collectie</div>
+            <div className="eyebrow mb-3">02 / Collectie</div>
             <h2 className="font-serif-display text-4xl md:text-5xl text-[#1A1A1A] tracking-tight">
               Drie pijlers van duurzaam leven
             </h2>
@@ -242,7 +241,7 @@ function Categories() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
               <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-end text-[#F4F1ED]">
-                <div className="overline text-[#F4F1ED]/80 mb-2">Categorie</div>
+                <div className="eyebrow text-[#F4F1ED]/80 mb-2">Categorie</div>
                 <div className="flex items-end justify-between gap-4">
                   <div>
                     <div className="font-serif-display text-3xl md:text-4xl leading-tight">{c.title}</div>
@@ -267,11 +266,11 @@ function Products() {
     { id: "care", name: "Verzorgingsset", price: "€ 32,00", tags: ["Plasticvrij"], img: IMG.personal },
   ];
   return (
-    <section id="producten" className="py-24 md:py-32 border-t border-[#D1CCC3]">
+    <section id="producten" className="py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
           <div>
-            <div className="overline mb-3">— 03 / Uitgelicht</div>
+            <div className="eyebrow mb-3">03 / Uitgelicht</div>
             <h2 className="font-serif-display text-4xl md:text-5xl text-[#1A1A1A] tracking-tight">
               Uitgelichte producten
             </h2>
@@ -296,7 +295,7 @@ function Products() {
                 />
                 <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
                   {p.tags.map((t) => (
-                    <span key={t} className="text-[10px] uppercase tracking-[0.15em] bg-[#F4F1ED]/95 backdrop-blur px-2 py-1 text-[#2C4C3B]">
+                    <span key={t} className="text-[10px] uppercase tracking-[0.15em] bg-[#F4F1ED]/95 backdrop-blur px-2 py-1 text-[#6B4F30]">
                       {t}
                     </span>
                   ))}
@@ -321,15 +320,15 @@ function Stats() {
     { num: "50+", label: "Gecontroleerde Leveranciers", desc: "Jaarlijks geaudit." },
   ];
   return (
-    <section id="duurzaamheid" className="py-24 md:py-32 bg-[#2C4C3B] text-[#F4F1ED] relative overflow-hidden">
+    <section id="duurzaamheid" className="py-24 md:py-32 bg-[#8B6F47] text-[#F4F1ED] relative overflow-hidden">
       <div className="absolute inset-0 grain opacity-30" />
       <div className="max-w-7xl mx-auto px-6 md:px-10 relative">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12">
           <div className="md:col-span-5">
-            <div className="overline text-[#F4F1ED]/70 mb-4">— 04 / Waarom Duurzaam?</div>
+            <div className="eyebrow text-[#F4F1ED]/70 mb-4">04 / Waarom Duurzaam?</div>
             <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] text-[#F4F1ED]">
               Cijfers die een<br />
-              <span className="italic text-[#C49A76]">verschil maken.</span>
+              <span className="italic text-[#F4E4CC]">verschil maken.</span>
             </h2>
           </div>
           <div className="md:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-8">
@@ -340,7 +339,7 @@ function Stats() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.7, delay: i * 0.1 }}
-                className="border-t border-[#F4F1ED]/25 pt-6"
+                className="pt-6"
               >
                 <div className="font-serif-display text-5xl md:text-6xl text-[#F4F1ED]">{it.num}</div>
                 <div className="mt-2 text-sm uppercase tracking-[0.18em] text-[#F4F1ED]/85">{it.label}</div>
@@ -393,16 +392,17 @@ function Contact() {
     }
   };
 
+  // No bottom border on inputs (lines removed). Use a subtle background instead.
   const fieldCls = (err) =>
-    `w-full bg-transparent border-b ${err ? "border-red-500" : "border-[#1A1A1A]/25"} focus:border-[#2C4C3B] py-3 text-[15px] text-[#1A1A1A] placeholder:text-[#1A1A1A]/40 transition-colors`;
+    `w-full bg-[#EDE6DC] ${err ? "ring-1 ring-red-500" : ""} focus:bg-[#E5DCCB] px-4 py-3 text-[15px] text-[#1A1A1A] placeholder:text-[#1A1A1A]/40 transition-colors rounded-md`;
 
   return (
-    <section id="contact" className="py-24 md:py-32 border-t border-[#D1CCC3]">
+    <section id="contact" className="py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-14">
         <div className="md:col-span-5">
-          <div className="overline mb-4">— 05 / Contact</div>
+          <div className="eyebrow mb-4">05 / Contact</div>
           <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] text-[#1A1A1A]">
-            Neem <span className="italic text-[#2C4C3B]">Contact</span> Op
+            Neem <span className="italic text-[#8B6F47]">Contact</span> Op
           </h2>
           <p className="mt-6 text-[16px] leading-[1.75] text-[#1A1A1A]/70 max-w-md">
             Heb je een vraag over onze producten of duurzaamheidsmissie? We
@@ -410,18 +410,18 @@ function Contact() {
           </p>
           <div className="mt-10 space-y-5">
             <div className="flex items-start gap-3 text-[#1A1A1A]/80">
-              <Mail className="w-4 h-4 mt-1 text-[#2C4C3B]" strokeWidth={1.5} />
+              <Mail className="w-4 h-4 mt-1 text-[#8B6F47]" strokeWidth={1.5} />
               <div>
-                <div className="overline mb-0.5">E-mail</div>
-                <a href="mailto:info@verdantia.nl" className="text-[15px] hover:text-[#2C4C3B]" data-testid="contact-email-link">
+                <div className="eyebrow mb-0.5">E-mail</div>
+                <a href="mailto:info@verdantia.nl" className="text-[15px] hover:text-[#8B6F47]" data-testid="contact-email-link">
                   info@verdantia.nl
                 </a>
               </div>
             </div>
             <div className="flex items-start gap-3 text-[#1A1A1A]/80">
-              <Clock className="w-4 h-4 mt-1 text-[#2C4C3B]" strokeWidth={1.5} />
+              <Clock className="w-4 h-4 mt-1 text-[#8B6F47]" strokeWidth={1.5} />
               <div>
-                <div className="overline mb-0.5">Openingstijden</div>
+                <div className="eyebrow mb-0.5">Openingstijden</div>
                 <div className="text-[15px]">Ma–Vr: 09:00–17:00</div>
               </div>
             </div>
@@ -434,9 +434,9 @@ function Contact() {
               data-testid="contact-success"
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              className="border border-[#2C4C3B] bg-white p-10 md:p-12"
+              className="bg-[#EDE6DC] p-10 md:p-12 rounded-md"
             >
-              <Check className="w-8 h-8 text-[#2C4C3B]" strokeWidth={1.4} />
+              <Check className="w-8 h-8 text-[#8B6F47]" strokeWidth={1.4} />
               <div className="font-serif-display text-3xl mt-4 text-[#1A1A1A]">Bedankt voor je bericht.</div>
               <p className="mt-3 text-[#1A1A1A]/65 leading-relaxed">
                 Je bericht is goed bij ons aangekomen. We nemen binnen één
@@ -451,10 +451,10 @@ function Contact() {
               </button>
             </motion.div>
           ) : (
-            <form onSubmit={onSubmit} data-testid="contact-form" noValidate className="space-y-7">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-7">
+            <form onSubmit={onSubmit} data-testid="contact-form" noValidate className="space-y-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="overline">Naam</label>
+                  <label className="eyebrow block mb-2">Naam</label>
                   <input
                     type="text"
                     value={form.name}
@@ -467,7 +467,7 @@ function Contact() {
                   {errors.name && <div className="mt-1 text-xs text-red-600" data-testid="contact-error-name">{errors.name}</div>}
                 </div>
                 <div>
-                  <label className="overline">E-mailadres</label>
+                  <label className="eyebrow block mb-2">E-mailadres</label>
                   <input
                     type="email"
                     value={form.email}
@@ -481,7 +481,7 @@ function Contact() {
                 </div>
               </div>
               <div>
-                <label className="overline">Onderwerp</label>
+                <label className="eyebrow block mb-2">Onderwerp</label>
                 <input
                   type="text"
                   value={form.subject}
@@ -493,7 +493,7 @@ function Contact() {
                 {errors.subject && <div className="mt-1 text-xs text-red-600" data-testid="contact-error-subject">{errors.subject}</div>}
               </div>
               <div>
-                <label className="overline">Bericht</label>
+                <label className="eyebrow block mb-2">Bericht</label>
                 <textarea
                   value={form.message}
                   onChange={update("message")}
@@ -504,7 +504,7 @@ function Contact() {
                 />
                 {errors.message && <div className="mt-1 text-xs text-red-600" data-testid="contact-error-message">{errors.message}</div>}
               </div>
-              <div className="pt-2 flex items-center justify-between gap-4">
+              <div className="pt-2 flex items-center justify-between gap-4 flex-wrap">
                 <p className="text-xs text-[#1A1A1A]/50 max-w-sm">
                   Door te versturen ga je akkoord met onze zorgvuldige
                   privacy-omgang. We gebruiken je gegevens uitsluitend om te
@@ -537,13 +537,13 @@ function Contact() {
 
 function Footer() {
   return (
-    <footer className="bg-[#2C4C3B] text-[#F4F1ED]">
+    <footer className="bg-[#3A2E22] text-[#F4F1ED]">
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-24">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12">
           <div className="md:col-span-5">
             <div className="flex items-center gap-2">
-              <Leaf className="w-5 h-5" strokeWidth={1.4} />
-              <span className="font-serif-display text-3xl">Verdantia</span>
+              <Leaf className="w-5 h-5 text-[#7FA890]" strokeWidth={1.4} />
+              <span className="font-serif-display text-3xl text-[#7FA890]">Verdantia</span>
             </div>
             <p className="mt-5 text-[15px] text-[#F4F1ED]/75 max-w-sm leading-relaxed">
               Een zorgvuldig samengestelde marktplaats voor premium, duurzame
@@ -551,14 +551,14 @@ function Footer() {
             </p>
           </div>
           <div className="md:col-span-3">
-            <div className="overline text-[#F4F1ED]/65">Onderneming</div>
+            <div className="eyebrow text-[#F4F1ED]/65">Onderneming</div>
             <ul className="mt-5 space-y-2.5 text-[15px]">
               <li>KVK-nummer: 73005851</li>
               <li>BTW-nummer: NL004567890B01</li>
             </ul>
           </div>
           <div className="md:col-span-4">
-            <div className="overline text-[#F4F1ED]/65">Contact</div>
+            <div className="eyebrow text-[#F4F1ED]/65">Contact</div>
             <ul className="mt-5 space-y-2.5 text-[15px]">
               <li>
                 <a href="mailto:info@verdantia.nl" className="hover:text-[#C49A76] transition-colors">
@@ -569,7 +569,7 @@ function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-16 pt-6 border-t border-[#F4F1ED]/15 flex flex-col md:flex-row justify-between gap-3 text-xs text-[#F4F1ED]/55">
+        <div className="mt-16 pt-6 flex flex-col md:flex-row justify-between gap-3 text-xs text-[#F4F1ED]/55">
           <div>© {new Date().getFullYear()} Verdantia — EchoHabitat. Alle rechten voorbehouden.</div>
           <div className="flex gap-5">
             <span>Algemene Voorwaarden</span>

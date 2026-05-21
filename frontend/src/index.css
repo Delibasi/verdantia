@@ -7,13 +7,14 @@
 :root {
   --verdantia-bg: #F4F1ED;
   --verdantia-fg: #1A1A1A;
-  --verdantia-primary: #2C4C3B;
-  --verdantia-primary-2: #3E6B53;
-  --verdantia-accent: #C49A76;
+  --verdantia-primary: #8B6F47;        /* warm brown (was green) */
+  --verdantia-primary-dark: #6B4F30;   /* deeper brown */
+  --verdantia-accent: #C49A76;         /* cognac */
   --verdantia-card: #FFFFFF;
   --verdantia-muted: #E5E0D8;
-  --verdantia-border: #D1CCC3;
   --verdantia-muted-fg: #6B6B66;
+  --verdantia-footer-bg: #3A2E22;      /* deep brown for footer */
+  --verdantia-logo: #2C4C3B;           /* logo stays green */
 }
 
 html, body, #root {
@@ -35,13 +36,14 @@ body {
   letter-spacing: -0.015em;
 }
 
-.overline {
+.eyebrow {
   font-family: 'Outfit', sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.22em;
   font-size: 0.72rem;
   font-weight: 500;
   color: var(--verdantia-muted-fg);
+  text-decoration: none;
 }
 
 ::selection {
@@ -76,9 +78,9 @@ body {
   transition: background-color 300ms ease, transform 300ms ease, box-shadow 300ms ease;
 }
 .btn-primary:hover {
-  background: #1F3A2C;
+  background: var(--verdantia-primary-dark);
   transform: translateY(-1px);
-  box-shadow: 0 8px 24px -12px rgba(44, 76, 59, 0.45);
+  box-shadow: 0 8px 24px -12px rgba(107, 79, 48, 0.45);
 }
 .btn-ghost {
   border: 1px solid var(--verdantia-fg);
@@ -94,7 +96,6 @@ input:focus, textarea:focus {
   outline: none;
 }
 
-/* hide scrollbars artistic */
 * { scrollbar-width: thin; scrollbar-color: #b9b3a8 transparent; }
 *::-webkit-scrollbar { width: 8px; height: 8px; }
 *::-webkit-scrollbar-thumb { background: #b9b3a8; border-radius: 4px; }
