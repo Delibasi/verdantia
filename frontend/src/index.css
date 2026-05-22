@@ -7,13 +7,12 @@
 :root {
   --verdantia-bg: #F4F1ED;
   --verdantia-fg: #1A1A1A;
-  --verdantia-primary: #8B6F47;        /* warm brown (was green) */
-  --verdantia-primary-dark: #6B4F30;   /* deeper brown */
-  --verdantia-accent: #C49A76;         /* cognac */
-  --verdantia-card: #FFFFFF;
-  --verdantia-muted: #E5E0D8;
+  --verdantia-primary: #1F1F1F;        /* neutral charcoal for buttons */
+  --verdantia-primary-dark: #000000;
+  --verdantia-surface: #EFECEC;        /* user-requested surface tone */
+  --verdantia-surface-2: #E5E2E2;      /* slightly darker for focus */
   --verdantia-muted-fg: #6B6B66;
-  --verdantia-footer-bg: #3A2E22;      /* deep brown for footer */
+  --verdantia-footer-bg: #1A1A1A;
   --verdantia-logo: #2C4C3B;           /* logo stays green */
 }
 
@@ -51,14 +50,12 @@ body {
   color: var(--verdantia-bg);
 }
 
-/* Nav link (no underline) */
 .link-underline {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
 }
 
-/* Grain overlay */
 .grain {
   position: relative;
 }
@@ -80,7 +77,7 @@ body {
 .btn-primary:hover {
   background: var(--verdantia-primary-dark);
   transform: translateY(-1px);
-  box-shadow: 0 8px 24px -12px rgba(107, 79, 48, 0.45);
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.35);
 }
 .btn-ghost {
   border: 1px solid var(--verdantia-fg);

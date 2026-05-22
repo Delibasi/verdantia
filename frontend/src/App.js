@@ -63,7 +63,7 @@ function Nav() {
               key={it.id}
               onClick={() => goTo(it.id)}
               data-testid={`nav-${it.id}`}
-              className="text-sm text-[#1A1A1A]/80 hover:text-[#8B6F47] transition-colors"
+              className="text-sm text-[#1A1A1A]/80 hover:text-[#1F1F1F] transition-colors"
             >
               {it.label}
             </button>
@@ -100,7 +100,7 @@ function Hero() {
             className="font-serif-display text-[44px] sm:text-[64px] md:text-[84px] leading-[0.95] tracking-tight text-[#1A1A1A]"
           >
             Natuurlijk Leven,
-            <span className="block italic text-[#8B6F47]">Bewust Kiezen.</span>
+            <span className="block italic text-[#1F1F1F]">Bewust Kiezen.</span>
           </motion.h1>
           <motion.p
             variants={fadeUp}
@@ -135,7 +135,7 @@ function Hero() {
               ["50+", "Leveranciers"],
             ].map(([num, label]) => (
               <div key={label}>
-                <div className="font-serif-display text-3xl md:text-4xl text-[#8B6F47]">{num}</div>
+                <div className="font-serif-display text-3xl md:text-4xl text-[#1F1F1F]">{num}</div>
                 <div className="mt-1 text-[12px] uppercase tracking-[0.18em] text-[#1A1A1A]/60">{label}</div>
               </div>
             ))}
@@ -172,7 +172,7 @@ function About() {
         <div className="md:col-span-4">
           <div className="eyebrow mb-4">01 / Ons Verhaal</div>
           <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] text-[#1A1A1A]">
-            Een leven in <span className="italic text-[#8B6F47]">balans</span> met de natuur.
+            Een leven in <span className="italic text-[#1F1F1F]">balans</span> met de natuur.
           </h2>
         </div>
         <div className="md:col-span-7 md:col-start-6">
@@ -193,7 +193,7 @@ function About() {
               { icon: Check, t: "Transparant", d: "Volledige inzicht in onze keten." },
             ].map(({ icon: Icon, t, d }) => (
               <div key={t}>
-                <Icon className="w-4 h-4 text-[#8B6F47] mb-3" strokeWidth={1.5} />
+                <Icon className="w-4 h-4 text-[#1F1F1F] mb-3" strokeWidth={1.5} />
                 <div className="font-serif-display text-xl text-[#1A1A1A]">{t}</div>
                 <div className="text-sm text-[#1A1A1A]/60 mt-1">{d}</div>
               </div>
@@ -295,7 +295,7 @@ function Products() {
                 />
                 <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
                   {p.tags.map((t) => (
-                    <span key={t} className="text-[10px] uppercase tracking-[0.15em] bg-[#F4F1ED]/95 backdrop-blur px-2 py-1 text-[#6B4F30]">
+                    <span key={t} className="text-[10px] uppercase tracking-[0.15em] bg-[#F4F1ED]/95 backdrop-blur px-2 py-1 text-[#1F1F1F]">
                       {t}
                     </span>
                   ))}
@@ -320,15 +320,15 @@ function Stats() {
     { num: "50+", label: "Gecontroleerde Leveranciers", desc: "Jaarlijks geaudit." },
   ];
   return (
-    <section id="duurzaamheid" className="py-24 md:py-32 bg-[#8B6F47] text-[#F4F1ED] relative overflow-hidden">
+    <section id="duurzaamheid" className="py-24 md:py-32 bg-[#EFECEC] text-[#1A1A1A] relative overflow-hidden">
       <div className="absolute inset-0 grain opacity-30" />
       <div className="max-w-7xl mx-auto px-6 md:px-10 relative">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12">
           <div className="md:col-span-5">
-            <div className="eyebrow text-[#F4F1ED]/70 mb-4">04 / Waarom Duurzaam?</div>
-            <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] text-[#F4F1ED]">
+            <div className="eyebrow text-[#1A1A1A]/70 mb-4">04 / Waarom Duurzaam?</div>
+            <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] text-[#1A1A1A]">
               Cijfers die een<br />
-              <span className="italic text-[#F4E4CC]">verschil maken.</span>
+              <span className="italic text-[#1A1A1A]/60">verschil maken.</span>
             </h2>
           </div>
           <div className="md:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-8">
@@ -341,9 +341,9 @@ function Stats() {
                 transition={{ duration: 0.7, delay: i * 0.1 }}
                 className="pt-6"
               >
-                <div className="font-serif-display text-5xl md:text-6xl text-[#F4F1ED]">{it.num}</div>
-                <div className="mt-2 text-sm uppercase tracking-[0.18em] text-[#F4F1ED]/85">{it.label}</div>
-                <div className="mt-3 text-sm text-[#F4F1ED]/65 leading-relaxed">{it.desc}</div>
+                <div className="font-serif-display text-5xl md:text-6xl text-[#1A1A1A]">{it.num}</div>
+                <div className="mt-2 text-sm uppercase tracking-[0.18em] text-[#1A1A1A]/85">{it.label}</div>
+                <div className="mt-3 text-sm text-[#1A1A1A]/65 leading-relaxed">{it.desc}</div>
               </motion.div>
             ))}
           </div>
@@ -394,7 +394,7 @@ function Contact() {
 
   // No bottom border on inputs (lines removed). Use a subtle background instead.
   const fieldCls = (err) =>
-    `w-full bg-[#EDE6DC] ${err ? "ring-1 ring-red-500" : ""} focus:bg-[#E5DCCB] px-4 py-3 text-[15px] text-[#1A1A1A] placeholder:text-[#1A1A1A]/40 transition-colors rounded-md`;
+    `w-full bg-[#EFECEC] ${err ? "ring-1 ring-red-500" : ""} focus:bg-[#E5E2E2] px-4 py-3 text-[15px] text-[#1A1A1A] placeholder:text-[#1A1A1A]/40 transition-colors rounded-md`;
 
   return (
     <section id="contact" className="py-24 md:py-32">
@@ -402,7 +402,7 @@ function Contact() {
         <div className="md:col-span-5">
           <div className="eyebrow mb-4">05 / Contact</div>
           <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] text-[#1A1A1A]">
-            Neem <span className="italic text-[#8B6F47]">Contact</span> Op
+            Neem <span className="italic text-[#1F1F1F]">Contact</span> Op
           </h2>
           <p className="mt-6 text-[16px] leading-[1.75] text-[#1A1A1A]/70 max-w-md">
             Heb je een vraag over onze producten of duurzaamheidsmissie? We
@@ -410,16 +410,16 @@ function Contact() {
           </p>
           <div className="mt-10 space-y-5">
             <div className="flex items-start gap-3 text-[#1A1A1A]/80">
-              <Mail className="w-4 h-4 mt-1 text-[#8B6F47]" strokeWidth={1.5} />
+              <Mail className="w-4 h-4 mt-1 text-[#1F1F1F]" strokeWidth={1.5} />
               <div>
                 <div className="eyebrow mb-0.5">E-mail</div>
-                <a href="mailto:info@verdantia.nl" className="text-[15px] hover:text-[#8B6F47]" data-testid="contact-email-link">
+                <a href="mailto:info@verdantia.nl" className="text-[15px] hover:text-[#1F1F1F]" data-testid="contact-email-link">
                   info@verdantia.nl
                 </a>
               </div>
             </div>
             <div className="flex items-start gap-3 text-[#1A1A1A]/80">
-              <Clock className="w-4 h-4 mt-1 text-[#8B6F47]" strokeWidth={1.5} />
+              <Clock className="w-4 h-4 mt-1 text-[#1F1F1F]" strokeWidth={1.5} />
               <div>
                 <div className="eyebrow mb-0.5">Openingstijden</div>
                 <div className="text-[15px]">Ma–Vr: 09:00–17:00</div>
@@ -434,9 +434,9 @@ function Contact() {
               data-testid="contact-success"
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              className="bg-[#EDE6DC] p-10 md:p-12 rounded-md"
+              className="bg-[#EFECEC] p-10 md:p-12 rounded-md"
             >
-              <Check className="w-8 h-8 text-[#8B6F47]" strokeWidth={1.4} />
+              <Check className="w-8 h-8 text-[#1F1F1F]" strokeWidth={1.4} />
               <div className="font-serif-display text-3xl mt-4 text-[#1A1A1A]">Bedankt voor je bericht.</div>
               <p className="mt-3 text-[#1A1A1A]/65 leading-relaxed">
                 Je bericht is goed bij ons aangekomen. We nemen binnen één
@@ -537,7 +537,7 @@ function Contact() {
 
 function Footer() {
   return (
-    <footer className="bg-[#3A2E22] text-[#F4F1ED]">
+    <footer className="bg-[#1A1A1A] text-[#F4F1ED]">
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-24">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12">
           <div className="md:col-span-5">
@@ -561,7 +561,7 @@ function Footer() {
             <div className="eyebrow text-[#F4F1ED]/65">Contact</div>
             <ul className="mt-5 space-y-2.5 text-[15px]">
               <li>
-                <a href="mailto:info@verdantia.nl" className="hover:text-[#C49A76] transition-colors">
+                <a href="mailto:info@verdantia.nl" className="hover:text-[#EFECEC] transition-colors">
                   info@verdantia.nl
                 </a>
               </li>
